@@ -13,7 +13,9 @@ An end-to-end production MLOps system for **Bank Account Fraud & Anomaly Detecti
 
 ## Demo Walkthrough (30s)
 
-![Demo Walkthrough](reports/drift/demo.gif)
+https://github.com/user-attachments/assets/365ff705-66eb-4769-92ee-d1f5d1d555ee
+
+
 
 - **FastAPI Swagger `/predict` & `/predict/batch`**: Real-time fraud scoring (`< 1 ms/record`, `~160–478 ms` per 500-record batch) with Pydantic v2 validation and automatic PostgreSQL `prediction_logs` persistence.
 - **MLflow Experiment Comparison**: Side-by-side tracking of `isolation_forest_baseline` vs. `lightgbm_champion` parameters, `PR-AUC`, `Recall@1%FPR`, `threshold.json`, and serialized `Pipeline` artifacts.
