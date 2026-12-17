@@ -1,0 +1,82 @@
+Metadata-Version: 2.4
+Name: fraud-anomaly-monitoring
+Version: 0.1.0
+Summary: Production MLOps framework for fraud anomaly detection and drift monitoring
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: pandas
+Requires-Dist: pyarrow
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: lightgbm
+Requires-Dist: mlflow
+Requires-Dist: evidently
+Requires-Dist: fastapi
+Requires-Dist: uvicorn[standard]
+Requires-Dist: pydantic
+Requires-Dist: pydantic-settings
+Requires-Dist: sqlalchemy
+Requires-Dist: psycopg[binary]
+Requires-Dist: pyyaml
+Requires-Dist: httpx
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+
+# Fraud Anomaly Monitoring
+
+Khung dự án MLOps chuẩn Production cho bài toán phát hiện gian lận (`fraud-anomaly-monitoring`) sử dụng Python 3.12, LightGBM, MLflow, FastAPI, PostgreSQL và Evidently.
+
+## Cấu trúc thư mục
+
+```text
+fraud-anomaly-monitoring/
+├── configs/
+│   └── config.yaml          # Cấu hình pipeline (data, split, training, monitoring)
+├── data/
+│   └── raw/                 # Dữ liệu thô (Base.csv)
+├── docker/
+│   └── Dockerfile.mlflow    # Image chạy MLflow Tracking Server
+├── reports/
+│   └── drift/               # Báo cáo data/model drift (Evidently)
+├── sql/                     # Schema & câu lệnh SQL cho PostgreSQL
+├── src/
+│   ├── data/                # Ingestion, validation và chia tập dữ liệu
+│   ├── features/            # Feature engineering
+│   ├── training/            # Huấn luyện, đánh giá và log MLflow
+│   ├── serving/             # FastAPI inference service
+│   └── monitoring/          # Giám sát drift và hiệu năng mô hình
+├── tests/                   # Unit & integration tests (pytest)
+├── .env.example             # Mẫu biến môi trường
+├── .gitignore               # Quy tắc loại trừ file khỏi Git
+├── docker-compose.yml       # Khởi chạy PostgreSQL và MLflow Server
+└── pyproject.toml           # Khai báo dependencies, ruff và pytest
+```
+
+## Khởi chạy nhanh
+
+1. **Tạo môi trường ảo Python 3.12 và cài đặt dependencies:**
+   ```bash
+   python -m venv .venv
+   # Windows PowerShell:
+   .venv\Scripts\Activate.ps1
+   pip install -e ".[dev]"
+   ```
+
+2. **Cấu hình biến môi trường:**
+   ```bash
+   cp .env.example .env
+   ```
+
+3. **Khởi động PostgreSQL và MLflow Tracking Server:**
+   ```bash
+   docker compose up -d --build
+   ```
+   - MLflow UI: http://localhost:5000
+   - PostgreSQL: `localhost:5432`
+
+4. **Kiểm tra code style & test:**
+   ```bash
+   ruff check .
+   pytest
+   ```

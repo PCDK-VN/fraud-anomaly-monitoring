@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.env
+data/raw/*.csv
+data/processed/
+mlruns/
+mlartifacts/
+.pytest_cache/
+.ruff_cache/
+models/

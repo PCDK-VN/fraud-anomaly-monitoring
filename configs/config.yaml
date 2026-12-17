@@ -1,0 +1,20 @@
+data:
+  raw_path: "data/raw/Base.csv"
+  target_col: "fraud_bool"
+  time_col: "month"
+  sample_frac: 0.25
+  random_state: 42
+
+split:
+  train_months: [0, 1, 2, 3, 4]
+  val_months: [5]
+  test_months: [6]
+  prod_months: [7]
+
+training:
+  max_fpr: 0.01
+  mlflow_tracking_uri: "http://localhost:5000"
+  experiment_name: "fraud-anomaly-detection"
+
+monitoring:
+  drift_share_threshold: 0.3

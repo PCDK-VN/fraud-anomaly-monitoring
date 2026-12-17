@@ -1,0 +1,90 @@
+{
+  "reference_rows": 27042,
+  "current_rows": 24211,
+  "total_columns_analyzed": 34,
+  "drifted_columns_count": 13,
+  "drift_share": 0.382353,
+  "drift_share_threshold": 0.3,
+  "alert_triggered": true,
+  "prediction_drift_detected": true,
+  "drifted_columns": [
+    {
+      "column": "velocity_4w",
+      "method": "Wasserstein distance (normed)",
+      "score": 1.855151,
+      "threshold": 0.1
+    },
+    {
+      "column": "velocity_24h",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.419219,
+      "threshold": 0.1
+    },
+    {
+      "column": "zip_count_4w",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.412788,
+      "threshold": 0.1
+    },
+    {
+      "column": "velocity_ratio_24h_4w",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.299034,
+      "threshold": 0.1
+    },
+    {
+      "column": "current_address_months_count",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.228263,
+      "threshold": 0.1
+    },
+    {
+      "column": "intended_balcon_amount",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.188079,
+      "threshold": 0.1
+    },
+    {
+      "column": "bank_branch_count_8w",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.168441,
+      "threshold": 0.1
+    },
+    {
+      "column": "velocity_6h",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.160847,
+      "threshold": 0.1
+    },
+    {
+      "column": "fraud_probability",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.145143,
+      "threshold": 0.1
+    },
+    {
+      "column": "name_email_similarity",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.131449,
+      "threshold": 0.1
+    },
+    {
+      "column": "credit_risk_score",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.121972,
+      "threshold": 0.1
+    },
+    {
+      "column": "date_of_birth_distinct_emails_4w",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.119796,
+      "threshold": 0.1
+    },
+    {
+      "column": "customer_age",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.118301,
+      "threshold": 0.1
+    }
+  ]
+}
