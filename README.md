@@ -1,6 +1,6 @@
 # Fraud Anomaly Monitoring
 
-![CI](https://github.com/<YOUR_GITHUB_USERNAME>/fraud-anomaly-monitoring/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/PCDK-VN/fraud-anomaly-monitoring/actions/workflows/ci.yml/badge.svg)](https://github.com/PCDK-VN/fraud-anomaly-monitoring/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-Champion-2E7D32)
